@@ -1,0 +1,1 @@
+In alt 1, we were challenged to make an interactive website using glitch.com. I decided to use reaction tests and minigames as a theme for my website. I also added features like a dropdown menu and images to make the user experience more enjoyable.
